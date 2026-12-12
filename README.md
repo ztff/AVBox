@@ -1,7 +1,7 @@
 > **本仓库为个人 fork**
 >
-> - 来源：[XiaochangXu/AVBox](https://github.com/XiaochangXu/AVBox)（上游 `main` 停在 `a6da734`；
->   2026-12-04 发布了 1.4.1 的 APK，但其界面重构代码未推送到 GitHub，无法同步）
+> - 来源：[XiaochangXu/AVBox](https://github.com/XiaochangXu/AVBox)，本 fork 基于 commit `a6da734`；
+>   上游此后重构为多模块结构并公开了源码
 > - 基线：commit `a6da734`（tag `v1.4.0`，含此前的 547 个提交历史）
 > - 改动清单：[CHANGELOG.md](CHANGELOG.md)
 > - 下载：[Releases](https://github.com/ztff/AVBox/releases)（当前 v1.3.2，独立签名，可与官方版并存安装）
@@ -19,7 +19,7 @@
 
 **为什么停**
 
-本 fork 的定位是在官方版基础上持续补充自己需要的功能，备份与恢复是其中完成度最高的一项，已在 1.3.2 收尾。此后上游在 2026-12-04 发布了 1.4.1，界面做了大范围重构，但只发布了 APK，重构后的源码没有推送到 GitHub，无法在其基础上继续同步，继续维护只会越偏越远，因此选择在此冻结。
+本 fork 的定位是在官方版基础上持续补充自己需要的功能，备份与恢复是其中完成度最高的一项，已在 1.3.2 收尾。此后上游恢复更新，2026-12-05 把代码重构成 app / shared / desktop 多模块结构并公开了源码（提交历史被重写为单个 first commit，`main` 移到 `4c978a1`）。两边结构差异太大，把备份功能搬过去等于重写，收益不抵成本，因此停在 1.3.2，后续功能以上游为准。
 
 **这意味着什么**
 
